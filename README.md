@@ -1,20 +1,17 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Space+Mono&weight=700&size=30&pause=1000&color=F7768E&alt_color=00F0FF&center=true&vCenter=true&width=820&lines=BOKINALA+RAJESWARA+RAO;AI+BUILDER+%7C+FULL-STACK+%26+SYSTEMS;DETERMINISTIC+GUARDRAILS+FOR+AI;SHIPPING+TESTED+SOFTWARE" alt="Typing SVG" />
-
-  <p align="center">
-    <b>Building full-stack web applications and deterministic safety/verification layers for AI agents.</b>
+  <h1>Bokinala Rajeswara Rao</h1>
+  <p><b>Full-Stack Developer · Building web applications and deterministic safety/verification layers for AI agents.</b></p>
+  <p>
+    <a href="mailto:rajeswararaobokinala@gmail.com">rajeswararaobokinala@gmail.com</a> ·
+    <a href="https://www.linkedin.com/in/rajeswara-rao-bokinala-8921ab295/">LinkedIn</a> ·
+    <a href="https://codewithrj006.github.io/portfolio/">Portfolio</a>
   </p>
-
-  <div align="center">
-    <a href="https://codewithrj006.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=Web&logoColor=00f0ff" alt="Portfolio" /></a>
-    <a href="https://github.com/CodeWithRJ006"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00f0ff" alt="GitHub" /></a>
-  </div>
 </div>
 
 <br/>
 
 ## Executive Summary
-> *3rd-year B.Tech CSE student at St. Martin's Engineering College, Hyderabad. I build full-stack web apps and AI-agent safety/verification systems—pairing AI coding tools with deterministic guardrails and automated test suites.*
+> *3rd-year B.Tech CSE student at St. Martin's Engineering College, Hyderabad (2024–2028, CGPA 8.0). I build full-stack web apps and AI-agent safety/verification systems—pairing AI coding tools with deterministic guardrails and automated test suites.*
 
 <table width="100%">
   <tr>
@@ -29,9 +26,9 @@
     <td width="50%" valign="top">
       <h3>Quick Facts</h3>
       <ul>
-        <li><b>Education:</b> 3rd-year B.Tech CSE, St. Martin's Engineering College, Hyderabad.</li>
+        <li><b>Education:</b> 3rd-year B.Tech CSE, St. Martin's Engineering College, Hyderabad (2024–2028, CGPA 8.0).</li>
         <li><b>Leadership:</b> Co-Lead (Web Development) at CoHo Club; Graphic Designer at Byte Club.</li>
-        <li><b>Open Source:</b> GSSoC '26 Contributor; 4 merged PRs (Salesforce LWC, Flint, KanaDojo).</li>
+        <li><b>Open Source:</b> GSSoC '26 Contributor; 6 merged PRs (Salesforce LWC, Sure, Flint, KanaDojo).</li>
         <li><b>Hackathons:</b> 8 entered, 5 podium finishes; iQOO Hackathon Hyderabad finalist.</li>
       </ul>
     </td>
@@ -42,16 +39,16 @@
 
 ## Open-Source Contributions
 
-*Status as of 4 Dec 2026 (live via GitHub API).*
+*Status as of 5 Dec 2026 (live via GitHub API).*
 
 | Repository | Pull Request | Summary | Status |
 | --- | --- | --- | --- |
+| `we-promise/sure` | [#6048](https://github.com/we-promise/sure/pull/6048) | Support Mercury credit card accounts via `/credit` | **Merged** |
+| `we-promise/sure` | [#6055](https://github.com/we-promise/sure/pull/6055) | Parse falsey `dry_run` args in `securities:deduplicate` | **Merged** |
 | `salesforce/lwc` | [#5965](https://github.com/salesforce/lwc/pull/5965) | Register `@api` props on mixin classes in SSR compiler | **Merged** |
 | `flint-fyi/flint` | [#4073](https://github.com/flint-fyi/flint/pull/4073) | Add missing Biome rules to rule-data | **Merged** |
 | `flint-fyi/flint` | [#4078](https://github.com/flint-fyi/flint/pull/4078) | Fill in comment directive report secondary and suggestions | **Merged** |
 | `lingdojo/kana-dojo` | [#34602](https://github.com/lingdojo/kana-dojo/pull/34602) | Add new trivia question | **Merged** |
-| `we-promise/sure` | [#6055](https://github.com/we-promise/sure/pull/6055) | Parse falsey `dry_run` args in `securities:deduplicate` *(Approved)* | Open |
-| `we-promise/sure` | [#6048](https://github.com/we-promise/sure/pull/6048) | Support Mercury credit card accounts via `/credit` | Open |
 | `Nasiko-Labs/nasiko` | [#404](https://github.com/Nasiko-Labs/nasiko/pull/404) | Sync `Cargo.lock` with workspace manifests | Open |
 | `vibrantlabsai/ragas` | [#3177](https://github.com/vibrantlabsai/ragas/pull/3177) | Prevent `RecursionError` in `MetricResult` copy/deepcopy/pickle | Open |
 | `bentoml/BentoML` | [#5809](https://github.com/bentoml/BentoML/pull/5809) | Pass normalized headers to OTLP exporter to prevent `TypeError` | Open |
@@ -77,7 +74,7 @@
 
 ### [Warden](https://github.com/CodeWithRJ006/warden) — Go Security Gateway for AI Financial Tools
 - Mediates agent tool calls via Redis rate limiting, Presidio + PostgreSQL PII tokenization, fail-closed model routing, and role/amount bounds (e.g., `finance-operator <= ₹10k`).
-- **6 Go test suites** passing across `model`, `pii`, `policy`, and `server` packages alongside **8** documented Architecture Decision Records.
+- **6 Go tests with 30 subtests** passing across `model`, `pii`, `policy`, and `server` packages alongside **8** documented Architecture Decision Records.
 
 ### [MANDATE](https://github.com/CodeWithRJ006/mandate) — Cryptographic Recourse Layer for UAP
 - Enforces ECDSA `prime256v1` signatures, nonce replay checks, a **>0.60** lexical similarity floor, and **2.0%** price tolerance for Razorpay UAP Track 2.
@@ -95,11 +92,11 @@
   <summary><b>Competitive Hackathons (8 entered, 5 podium finishes)</b></summary>
   <br/>
   <ul>
-    <li><b>iQOO Hackathon Hyderabad:</b> Finalist.</li>
-    <li><b>1st Place @ Connect-a-ton (VNR Convergence):</b> Full-stack rapid sprint.</li>
-    <li><b>2nd Prize @ VNR Convergence Software Hackathon:</b> Core contributor on <a href="https://github.com/MokuLakshithReddy/PiggyBack">PiggyBack (MOSAIC)</a> (SH-205 logistics recovery).</li>
-    <li><b>3rd Place @ Darknetrix Hackathon:</b> State-level daytime sprint at Loyola Academy.</li>
-    <li><b>Special Mention @ The CEO Challenge:</b> Impulse BVRIT.</li>
+    <li><b>VNR Convergence 2025:</b> 1st Place, Connect-a-ton · 2nd Place, Ideathon · 3rd Place, Game-a-thon</li>
+    <li><b>VNR Convergence 2026:</b> 2nd Prize, Software Hackathon (PiggyBack / MOSAIC, SH-205 logistics recovery)</li>
+    <li><b>Darknetrix State-Level Hackathon, Loyola Academy:</b> 3rd Place</li>
+    <li><b>iQOO Hackathon Hyderabad:</b> Finalist</li>
+    <li><b>The CEO Challenge, Impulse BVRIT</b> <i>(not counted as a podium)</i>: Special Mention</li>
   </ul>
 </details>
 
